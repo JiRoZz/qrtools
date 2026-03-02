@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Barcode Generator{% endblock %}
+{% block content %}
+    <h1>Generate Barcode</h1>
+    <form method="post">
+        <label for="data">Data (numbers for EAN, any text for Code128):</label>
+        <input type="text" name="data" id="data" required>
+        <label for="type">Barcode Type:</label>
+        <select name="type" id="type">
+            <option value="code128">Code128</option>
+            <option value="ean13">EAN13</option>
+            <option value="ean8">EAN8</option>
+            <option value="isbn13">ISBN13</option>
+            <option value="upca">UPC-A</option>
+        </select>
+        <button type="submit">Generate</button>
+    </form>
+{% endblock %}

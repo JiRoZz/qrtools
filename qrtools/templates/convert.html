@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Document Converter{% endblock %}
+{% block content %}
+    <h1>Convert Document to PDF</h1>
+    <p>Upload a .txt or .docx file. It will be converted to PDF and downloaded.</p>
+    <form method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".txt,.docx" required>
+        <button type="submit">Convert</button>
+    </form>
+{% endblock %}

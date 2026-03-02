@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}QR Code Generator{% endblock %}
+{% block content %}
+    <h1>Generate QR Code</h1>
+    <form method="post">
+        <label for="data">Text or URL:</label>
+        <input type="text" name="data" id="data" required>
+        <button type="submit">Generate</button>
+    </form>
+{% endblock %}

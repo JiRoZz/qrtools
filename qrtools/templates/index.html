@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to QRtools</h1>
+            <p>Your one-stop solution for QR codes, barcodes, and document conversion.</p>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Choose a Service</h2>
+        <div class="cards">
+            <div class="card">
+                <i class="fas fa-qrcode fa-3x"></i>
+                <h3>QR Code Generator</h3>
+                <p>Create custom QR codes for URLs, text, and more.</p>
+                <a href="{{ url_for('qr') }}" class="btn">Generate QR</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-barcode fa-3x"></i>
+                <h3>Barcode Generator</h3>
+                <p>Generate various barcode types (Code128, EAN, UPC).</p>
+                <a href="{{ url_for('barcode') }}" class="btn">Generate Barcode</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-file-pdf fa-3x"></i>
+                <h3>Document Converter</h3>
+                <p>Convert .txt or .docx files to PDF instantly.</p>
+                <a href="{{ url_for('convert') }}" class="btn">Convert Now</a>
+            </div>
+        </div>
+    </section>
+{% endblock %}
